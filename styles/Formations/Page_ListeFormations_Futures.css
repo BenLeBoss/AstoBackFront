@@ -1,0 +1,200 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* plage de poids */
+  font-stretch: 75% 100%; /* plage de largeur */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+.Page_ListeFormations_Futures-root * {
+  margin : 0;
+  padding : 0;
+  box-sizing : border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.Page_ListeFormations_Futures-root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #e5e5e5;
+    min-height: 100vh; /* Permet le scroll si le contenu déborde */
+    height:auto;
+    padding-top: 30px;
+    gap: 30px; /* espace entre header et main */
+}
+
+/*-------------------------------------------- Partie 'HEADER' ---------------------------------------------------*/
+
+/*partie haute de la page (barre de recherche, filtre...)*/
+.Page_ListeFormations_Futures-root .header{
+    width: 90%;
+    height: 170px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Page_ListeFormations_Futures-root .header .header-titre .titre{
+  font-family: 'Manrope', sans-serif;
+  padding: 20px 20px;
+}
+
+.Page_ListeFormations_Futures-root .header .container-bouton{
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+/*-------------------------------------------- Partie 'MAIN' ---------------------------------------------------*/
+
+/*partie basse (liste collabs)*/
+.Page_ListeFormations_Futures-root .main{
+    width: 90%;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Page_ListeFormations_Futures-root .main .titre{
+    font-family: 'Manrope', sans-serif;
+    padding: 20px 20px;
+}
+
+/*tableau*/
+.Page_ListeFormations_Futures-root .main .table-data{
+  width:100%;
+}
+
+/*tableau entete*/
+.Page_ListeFormations_Futures-root .main .table-data thead tr{
+  font-size: 20px;
+  background-color: #C6E1F2;
+}
+
+
+/*espacement entre les lignes*/
+.Page_ListeFormations_Futures-root .main .table-data tbody td, 
+.Page_ListeFormations_Futures-root .main .table-data thead th{
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.Page_ListeCollaborateur-root .main .main-table-data td:nth-child(1), .Page_ListeCollaborateur-root .main .main-table-data td:nth-child(1), 
+.Page_ListeCollaborateur-root .main .main-table-data td:nth-child(4), .Page_ListeCollaborateur-root .main .main-table-data td:nth-child(4), 
+.Page_ListeCollaborateur-root .main .main-table-data td:nth-child(5), .Page_ListeCollaborateur-root .main .main-table-data td:nth-child(5), 
+.Page_ListeCollaborateur-root .main .main-table-data td:nth-child(6), .Page_ListeCollaborateur-root .main .main-table-data td:nth-child(6){
+  text-align: center;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Numero{
+  width : 5%;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Description{
+  width : 30%;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Fonction{
+  width : 30%;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Agence{
+  width : 10%;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Niveau{
+  width : 15%;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Icone{
+  width : 10%;
+}
+
+
+
+/*tableau body et lignes*/
+.Page_ListeCollaborateur-root .main .main-table-data tbody tr:hover{
+  background-color: #eee8e852;
+}
+.Page_ListeCollaborateur-root .main .main-table-data tbody th:hover{
+  cursor: pointer;
+}
+
+/*icone trash can de chaque ligne*/
+.Page_ListeCollaborateur-root .main .liste-element-Icone{
+    width: 25px;
+    height: auto;
+    padding: 3px 3px;
+    cursor: pointer;
+}
+
+/*passer sur l'icone trash can de chaque ligne*/
+.Page_ListeCollaborateur-root .main .liste-element-Icone:hover{
+    fill: red;
+}
+
+/*cliquer sur l'icone trash can de chaque ligne*/
+.Page_ListeCollaborateur-root .main .liste-element-Icone:active{
+    fill: #fff;
+    background-color: red;
+}
+
+
+
+/*div qui prend tout l'écran pour le spinner*/
+.Page_ListeCollaborateur-root .loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/*chargement après action ou clic sur bouton submit (spinner)*/
+.Page_ListeCollaborateur-root .spinner {
+  width: 50px;
+  height: 50px;
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  z-index:1000;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

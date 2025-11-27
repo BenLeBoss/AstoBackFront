@@ -1,0 +1,246 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* plage de poids */
+  font-stretch: 75% 100%; /* plage de largeur */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+.Page_RecapPerso_Formation-root * {
+  margin : 0;
+  padding : 0;
+  box-sizing : border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.Page_RecapPerso_Formation-root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #e5e5e5;
+    min-height: 100vh; /* Permet le scroll si le contenu déborde */
+    height:auto;
+    padding-top: 30px;
+    gap: 30px; /* espace entre header et main */
+}
+
+
+/*-------------------------------------------- Partie 'HEADER' ---------------------------------------------------*/
+
+/*partie haute de la page*/
+.Page_RecapPerso_Formation-root .header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    height: 220px;
+    background-color: #fff;
+    border-radius: 25px;
+}
+
+/*titre*/
+.Page_RecapPerso_Formation-root .header .header-titre{
+    padding : 15px;
+}
+/*titre*/
+.Page_RecapPerso_Formation-root .header .header-titre h1{
+    font-family: 'Manrope', sans-serif;
+}
+
+/*div contenant les infos du collaborateur et la liste des années*/
+.Page_RecapPerso_Formation-root .header .header-souspartie{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    padding : 20px;
+}
+
+/*infos du collaborateur*/
+.Page_RecapPerso_Formation-root .header .header-souspartie .info-collab .label-Description{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/*liste des années*/
+.Page_RecapPerso_Formation-root .header .header-souspartie .liste-annee .ListeAnnee_formation{
+  padding : 15px 12px 15px 40px;
+  margin-right: 10px;
+  width: 100%;
+  border-radius : 5px;
+  border : none;
+  background-color : #f2f2f2;
+  margin-bottom : 10px;
+  outline : none;
+}
+
+
+/*-------------------------------------------- Partie 'MAIN' ---------------------------------------------------*/
+
+/*partie basse et milieu de la page*/
+.Page_RecapPerso_Formation-root .main{
+    display:flex;
+    width:90%;
+    height: auto;
+    background-color: #fff;
+    border-radius: 25px;
+    padding: 20px;
+}
+
+/*tableau*/
+.Page_RecapPerso_Formation-root .main .table-data-formation{
+  width:100%;
+}
+
+/*espacement entre les lignes du tableau*/
+.Page_RecapPerso_Formation-root .main .table-data-formation tbody td, 
+.Page_RecapPerso_Formation-root .main .table-data-formation thead th{
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+
+/*tableau entete*/
+.Page_RecapPerso_Formation-root .main .table-data-formation thead tr{
+  font-size: 20px;
+  background-color: #C6E1F2;
+}
+
+/*dimension colonne formation*/
+.Page_RecapPerso_Formation-root .main .table-data-formation .table-col-Formation{
+  width : 20%;
+}
+
+/*dimension colonne theme*/
+.Page_RecapPerso_Formation-root .main .table-data-formation .table-col-Theme{
+  width : 50%;
+}
+
+/*dimension colonne date*/
+.Page_RecapPerso_Formation-root .main .table-data-formation .table-col-Date{
+  width : 10%;
+}
+
+/*dimension colonne duree*/
+.Page_RecapPerso_Formation-root .main .table-data-formation .table-col-Duree{
+  width : 10%;
+}
+
+/*dimension colonne conformite*/
+.Page_RecapPerso_Formation-root .main .table-data-formation .table-col-Conformite{
+  width : 10%;
+}
+
+/*colonne type de formation*/
+.Page_RecapPerso_Formation-root .main .table-data-formation tbody th:nth-child(1), .Page_RecapPerso_Formation-root .main .table-data-formation tbody th:nth-child(1){
+  text-align: left;
+}
+
+.Page_RecapPerso_Formation-root .main .table-data-formation td:nth-child(3), .Page_RecapPerso_Formation-root .main .table-data-formation td:nth-child(3), 
+.Page_RecapPerso_Formation-root .main .table-data-formation td:nth-child(4), .Page_RecapPerso_Formation-root .main .table-data-formation td:nth-child(4), 
+.Page_RecapPerso_Formation-root .main .table-data-formation td:nth-child(5), .Page_RecapPerso_Formation-root .main .table-data-formation td:nth-child(5){
+  text-align: center;
+}
+
+/*colonne date*/
+.Page_RecapPerso_Formation-root .main .table-data-formation .table-data-col-date{
+  text-align: center;
+}
+
+
+/*ligne de calcul de total des heures*/
+.Page_RecapPerso_Formation-root .main .table-data-formation .table-data-total-heures{
+  background-color: #f3f3f3;
+}
+
+/*ligne de total des heures colonne du label de total des heures*/
+.Page_RecapPerso_Formation-root .main .table-data-formation .table-data-total-heures .colonne-label-total{
+  text-align: right;
+  font-weight: bold;
+}
+
+/*ligne de total des heures colonne de total des heures*/
+.Page_RecapPerso_Formation-root .main .table-data-formation tbody .table-data-total-heures .colonne-heure-total{
+  text-align: center;
+  font-weight: bold;
+}
+
+/*ligne de total des heures : colonne de conformité*/
+.Page_RecapPerso_Formation-root .main .table-data-formation tbody .table-data-total-heures .colonne-label-conformite .label-conforme,
+.Page_RecapPerso_Formation-root .main .table-data-formation tbody .table-data-total-heures .colonne-label-conformite .label-nonconforme,
+.Page_RecapPerso_Formation-root .main .table-data-formation tbody .table-data-total-heures .colonne-label-conformite .label-noncomptabilise{
+  font-size: 12px;
+  padding: 2px 5px;
+  border-radius: 25px;
+}
+
+/*colonne conformité label conforme*/
+.Page_RecapPerso_Formation-root .main .table-data-formation tbody .table-data-total-heures .colonne-label-conformite .label-conforme{
+  color : #0b6d02;
+  background-color: rgba(159, 243, 151, 0.6);
+  opacity: 20;
+}
+
+/*colonne conformité label non conforme*/
+.Page_RecapPerso_Formation-root .main .table-data-formation tbody .table-data-total-heures .colonne-label-conformite .label-nonconforme{
+  color : #a10303;
+  background-color: rgba(250, 150, 150, 0.6);
+  opacity: 20;
+}
+
+/*colonne conformité label non comptabilisé*/
+.Page_RecapPerso_Formation-root .main .table-data-formation tbody .table-data-total-heures .colonne-label-conformite .label-noncomptabilise{
+  color : #034c9e;
+  background-color: rgba(150, 205, 250, 0.6);
+  opacity: 20;
+}
+
+
+
+
+
+
+
+
+
+/*Style de l'écran lors d'un chargement nécessiant le spinner*/
+.Page_RecapPerso_Formation-root .loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.Page_RecapPerso_Formation-root .spinner {
+  width: 50px;
+  height: 50px; /* crée un carré de 50*50 */
+  border: 6px solid #f3f3f3; /*crée une bordure au carré*/
+  border-top: 6px solid #333; /*change la bordure du haut en blanc*/ 
+  border-radius: 50%; /*transforme le carré en cercle*/
+  animation: spin 1s linear infinite; /* crée une animation nommée 'spin' avec une durée de 1 seconde, une vitesse de rotation constante et une répétition à l'inifi */
+}
+
+@keyframes spin { /*utilise l'animation de 'spin'*/
+  to { transform: rotate(360deg); } /*fait tourner l'élément sur lui-même (360°)*/
+}

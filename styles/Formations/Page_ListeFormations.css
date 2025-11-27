@@ -1,0 +1,165 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* plage de poids */
+  font-stretch: 75% 100%; /* plage de largeur */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+.Page_Liste_Formations-root * {
+  margin : 0;
+  padding : 0;
+  box-sizing : border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.Page_Liste_Formations-root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #e5e5e5;
+    min-height: 100vh; /* Permet le scroll si le contenu déborde */
+    height:auto;
+    padding-top: 30px;
+    gap: 30px; /* espace entre header et main */
+}
+
+
+/*-------------------------------------------- Partie 'HEADER' ---------------------------------------------------*/
+
+/*partie haute de la page*/
+.Page_Liste_Formations-root .header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    height: 80px;
+    background-color: #fff;
+    border-radius: 25px;
+}
+
+/*titre*/
+.Page_Liste_Formations-root .header .header-titre{
+    padding : 15px;
+}
+/*titre*/
+.Page_Liste_Formations-root .header .header-titre h1{
+    font-family: 'Manrope', sans-serif;
+}
+
+
+
+/*-------------------------------------------- Partie 'MAIN' ---------------------------------------------------*/
+
+/*partie haute de la page*/
+.Page_Liste_Formations-root .main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    gap:50px;
+}
+
+/*div container des tableaux*/
+.Page_Liste_Formations-root .main .container-titre-tableau1,
+.Page_Liste_Formations-root .main .container-titre-tableau2{
+    width: 100%;
+    background-color: #fff;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*titres*/
+.Page_Liste_Formations-root .main .titre-tableau{
+  padding: 20px 20px;
+  font-family: 'Manrope', sans-serif;
+}
+
+/*tableaux*/
+.Page_Liste_Formations-root .main .table{
+  width:97%;
+  margin-bottom: 20px;
+}
+
+/*espacement entre les lignes du tableau*/
+.Page_Liste_Formations-root .main .table tbody td, 
+.Page_Liste_Formations-root .main .table thead th{
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+
+/*tableau entete*/
+.Page_Liste_Formations-root .main .table thead tr{
+  font-size: 20px;
+  background-color: #C6E1F2;
+}
+
+/*dimension des colonnes*/
+.Page_Liste_Formations-root .main .table .table-col-Index{
+  width : 3%;
+}
+.Page_Liste_Formations-root .main .table .table-col-Type{
+  width : 21%;
+}
+.Page_Liste_Formations-root .main .table .table-col-Theme{
+  width : 40%;
+}
+.Page_Liste_Formations-root .main .table .table-col-Date{
+  width : 9%;
+}
+.Page_Liste_Formations-root .main .table .table-col-Duree{
+  width : 9%;
+}
+.Page_Liste_Formations-root .main .table .table-col-EnLignePresentiel{
+  width : 9%;
+}
+.Page_Liste_Formations-root .main .table .table-col-Obligatoire{
+  width : 9%;
+}
+
+.Page_Liste_Formations-root .main .table .table-data-col-Index,
+.Page_Liste_Formations-root .main .table .table-data-col-DateFormation,
+.Page_Liste_Formations-root .main .table .table-data-col-Duree,
+.Page_Liste_Formations-root .main .table .table-data-col-EnLignePresentiel,
+.Page_Liste_Formations-root .main .table .table-data-col-EstObligatoire{
+  text-align: center;
+}
+
+/*colone Theme*/
+.Page_Liste_Formations-root .main .table .table-data-col-Theme{
+  color: #27466F;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/*colone Theme hover*/
+.Page_Liste_Formations-root .main .table .table-data-col-Theme:hover{
+  color: white;
+  background-color: #27466F;
+  text-decoration: underline;
+}
+
+/*colone Theme click*/
+.Page_Liste_Formations-root .main .table .table-data-col-Theme:active{
+  color: rgb(221, 206, 0);
+  background-color: white;
+  text-decoration: underline;
+}
+

@@ -1,0 +1,179 @@
+@font-face {
+  font-family: 'Roboto Variable';
+  src: url('/fonts/Roboto-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: 100 900; /* plage de poids */
+  font-stretch: 75% 100%; /* plage de largeur */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Roboto Variable';
+  src: url('/fonts/Roboto-Italic-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-stretch: 75% 100%;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Noto Regular';
+  src: url('/fonts/notosans-variablefont_wdthwght-webfont.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Noto Italic';
+  src: url('/fonts/notosans-italic-variablefont_wdthwght-webfont.woff2') format('woff2');
+  font-weight: normal;
+  font-style: italic;
+}
+
+.PageCreationProfil-root * {
+  margin : 0;
+  padding : 0;
+  box-sizing : border-box;
+  font-family : 'Noto Serif', sans-serif;
+}
+
+.PageCreationProfil-root {
+  display : flex;
+  align-items : center;
+  justify-content : center;
+  min-height : 100dvh;
+  background : #eeee
+}
+
+/*formulaire de création de compte*/
+.PageCreationProfil-root .container_creationAccount {
+  position :relative;
+  width : 600px;
+  height : 650px;
+  background : #fff;
+  border-radius : 25px;
+  display : inline-block;
+  padding : 40px 60px;
+  min-width : 300px;
+}
+
+/*titre*/
+.PageCreationProfil-root h1{
+  color : #000000;
+  margin-bottom : 30px;
+  text-align : center;
+}
+
+/*champs + bouton*/
+.PageCreationProfil-root .container_creationAccount .inputs,  .PageCreationProfil-root .container_creationAccount .ButtonEvent{
+  display : flex;
+  flex-direction : column
+}
+
+/*champs input text identifiant et mot de passe*/
+.PageCreationProfil-root .container_creationAccount .inputs input[type='email'], input[type='password'], input[type='text'], input[type='tel']{
+  padding : 15px 12px 15px 40px;
+  width: 100%;
+  border-radius : 5px;
+  border : none;
+  background-color : #f2f2f2;
+  margin-bottom : 10px;
+  outline : none;
+}
+
+/*bouton se connecter*/
+.PageCreationProfil-root .container_creationAccount .ButtonEvent button{
+  padding : 15px;
+  margin-top : 30px
+}
+
+/*pas de compte*/
+.PageCreationProfil-root .container_creationAccount .NoAccount{
+  padding : 5px;
+  text-align: left;
+  float: left;
+}
+
+/*souris qui passe sur le pas de compte*/
+.PageCreationProfil-root .container_creationAccount .NoAccount:hover{
+  color: #2c47a1;
+  text-decoration: underline;
+  cursor : pointer
+}
+
+/*mot de passe oublié*/
+.PageCreationProfil-root.container_creationAccount .ForgotPw{
+  padding : 5px;
+  text-align:right;
+  float:right;
+}
+
+/*souris qui passe sur le mot de passe oublié*/
+.PageCreationProfil-root .container_creationAccount .ForgotPw:hover{
+  color: #2c47a1;
+  text-decoration: underline;
+  cursor : pointer
+}
+
+/*calibre les champs et icones de la page de connexion*/
+.PageCreationProfil-root .inputs-icon {
+  position: relative;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+/*règle les icones et leur position par rapport à l'input text*/
+.PageCreationProfil-root .inputs-icon .icon {
+  position: absolute;
+  left: 10px; /* distance entre l'icône et le bord du champ */
+  top: 38%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  pointer-events: none; /* l'icône ne bloque pas les clics */
+}
+
+/*icones des yeux pour afficher ou non le mot de passe*/
+.PageCreationProfil-root .inputs-icon .eye-icon {
+  position: absolute;
+  right: 10px;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+/*logo astoria*/
+.PageCreationProfil-root .logoAstoria {
+  width: 50px;
+  height: auto;
+  display : block;
+  margin : 0 auto;
+}
+
+/*Style de l'écran lors d'un chargement nécessiant le spinner*/
+.PageCreationProfil-root .loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/*chargement*/
+.PageCreationProfil-root .spinner {
+  width: 50px;
+  height: 50px;
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

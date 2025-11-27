@@ -1,0 +1,139 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* plage de poids */
+  font-stretch: 75% 100%; /* plage de largeur */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+.PageChangerMDP-root * {
+  margin : 0;
+  padding : 0;
+  box-sizing : border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.PageChangerMDP-root {
+  display : flex;
+  align-items : center;
+  justify-content : center;
+  height : 100vh;
+  background : #eeee
+}
+
+.PageChangerMDP-root .container{
+  position :relative;
+  width : 600px;
+  height : 600px;
+  background : #fff;
+  border-radius : 25px;
+  display : inline-block;
+  padding : 40px 60px;
+  min-width : 300px;
+}
+
+/*titre*/
+.PageChangerMDP-root h1{
+    color : #000000;
+    margin-bottom : 30px;
+    text-align : center;
+    font-family : 'Manrope', sans-serif;
+}
+
+
+.PageChangerMDP-root .container .inputs,  .PageChangerMDP-root .container .ButtonEvent{
+  display : flex;
+  flex-direction : column
+}
+
+/*champs input text mail et mot de passe*/
+.PageChangerMDP-root .container .inputs input[type='email'], input[type='text'], input[type='password']{
+  padding : 15px 12px 15px 40px;
+  width: 100%;
+  border-radius : 5px;
+  border : none;
+  background-color : #f2f2f2;
+  margin-bottom : 10px;
+  outline : none;
+}
+
+.PageChangerMDP-root .container .inputs #email {
+  color: #999;
+  cursor: not-allowed;
+}
+
+/*bouton se connecter*/
+.PageChangerMDP-root .container .ButtonEvent button{
+  padding : 15px;
+  margin-top : 30px
+}
+
+/*calibre les champs et icones de la page de connexion*/
+.PageChangerMDP-root .inputs-icon {
+  position: relative;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+/*règle les icones et leur position par rapport à l'input text*/
+.PageChangerMDP-root .inputs-icon .icon {
+  position: absolute;
+  left: 10px; /* distance entre l'icône et le bord du champ */
+  top: 38%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  pointer-events: none; /* l'icône ne bloque pas les clics */
+}
+
+/*icones des yeux pour afficher ou non le mot de passe*/
+.PageChangerMDP-root .inputs-icon .eye-icon {
+  position: absolute;
+  right: 10px;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+/*Style de l'écran lors d'un chargement nécessiant le spinner*/
+.PageChangerMDP-root .loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.PageChangerMDP-root .spinner {
+  width: 50px;
+  height: 50px; /* crée un carré de 50*50 */
+  border: 6px solid #f3f3f3; /*crée une bordure au carré*/
+  border-top: 6px solid #333; /*change la bordure du haut en blanc*/ 
+  border-radius: 50%; /*transforme le carré en cercle*/
+  animation: spin 1s linear infinite; /* crée une animation nommée 'spin' avec une durée de 1 seconde, une vitesse de rotation constante et une répétition à l'inifi */
+}
+
+@keyframes spin { /*utilise l'animation de 'spin'*/
+  to { transform: rotate(360deg); } /*fait tourner l'élément sur lui-même (360°)*/
+}

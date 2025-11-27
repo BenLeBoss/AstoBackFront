@@ -1,0 +1,272 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* plage de poids */
+  font-stretch: 75% 100%; /* plage de largeur */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+.Page_ListeCollaborateur-root * {
+  margin : 0;
+  padding : 0;
+  box-sizing : border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.Page_ListeCollaborateur-root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #e5e5e5;
+    min-height: 100vh; /* Permet le scroll si le contenu déborde */
+    height:auto;
+    padding-top: 30px;
+    gap: 30px; /* espace entre header et main */
+}
+
+/*-------------------------------------------- Partie 'HEADER' ---------------------------------------------------*/
+
+/*partie haute de la page (barre de recherche, filtre...)*/
+.Page_ListeCollaborateur-root .header{
+    width: 90%;
+    height: 220px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.Page_ListeCollaborateur-root .header .header-titre{
+  font-family:'Manrope', sans-serif;
+  padding: 20px 20px;
+}
+
+.Page_ListeCollaborateur-root .header .inputs {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.conteneur-recherche {
+  position: relative;
+  width: 30%;
+  margin-right: 10px;
+}
+
+.Page_ListeCollaborateur-root .header .inputs .recherche-nom{
+  padding : 15px 12px 15px 40px;
+  width: 100%;
+  border-radius : 5px;
+  border : none;
+  background-color : #f2f2f2;
+  margin-bottom : 10px;
+  outline : none;
+}
+
+.Page_ListeCollaborateur-root .header .inputs .liste-elements{
+  padding : 15px 12px 15px 40px;
+  margin-right: 10px;
+  width: 30%;
+  border-radius : 5px;
+  border : none;
+  background-color : #f2f2f2;
+  margin-bottom : 10px;
+  outline : none;
+}
+
+/*icone de recherche*/
+.Page_ListeCollaborateur-root .header .inputs .icon-search {
+  position: absolute;
+  padding : 3px 3px;
+  right: 2%;
+  top: 42%;
+  transform: translateY(-50%);
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+/*passer sur l'icone de recherche*/
+.Page_ListeCollaborateur-root .header .inputs .icon-search:hover {
+  fill: #27466F;
+}
+
+/*cliquer sur l'icone de recherche*/
+.Page_ListeCollaborateur-root .header .inputs .icon-search:active {
+  fill: #fff;
+  background-color: #27466F;
+}
+
+
+.conteneur-reset {
+  align-items: center;
+}
+
+/*icone de reset*/
+.Page_ListeCollaborateur-root .header .inputs .icon-reset {
+  margin-left: auto;
+  padding : 3px 3px;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
+
+/*passer sur l'icone de reset*/
+.Page_ListeCollaborateur-root .header .inputs .icon-reset:hover {
+  fill: #27466F;
+}
+
+/*cliquer sur l'icone de reset*/
+.Page_ListeCollaborateur-root .header .inputs .icon-reset:active {
+  fill: #fff;
+  background-color: #27466F;
+}
+
+/*label nombre de lignes*/
+.Page_ListeCollaborateur-root .header .conteneur-nblignes{
+  padding : 10px 10px;
+  margin-top: 10px;
+}
+
+
+/*-------------------------------------------- Partie 'MAIN' ---------------------------------------------------*/
+
+/*partie basse (liste collabs)*/
+.Page_ListeCollaborateur-root .main{
+    width: 90%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+/*tableau*/
+.Page_ListeCollaborateur-root .main .main-table-data{
+  width:100%;
+}
+
+/*espacement entre les lignes*/
+.Page_ListeCollaborateur-root .main .main-table-data tbody td, 
+.Page_ListeCollaborateur-root .main .main-table-data thead th{
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.Page_ListeCollaborateur-root .main .main-table-data td:nth-child(1), .Page_ListeCollaborateur-root .main .main-table-data td:nth-child(1), 
+.Page_ListeCollaborateur-root .main .main-table-data td:nth-child(4), .Page_ListeCollaborateur-root .main .main-table-data td:nth-child(4), 
+.Page_ListeCollaborateur-root .main .main-table-data td:nth-child(5), .Page_ListeCollaborateur-root .main .main-table-data td:nth-child(5), 
+.Page_ListeCollaborateur-root .main .main-table-data td:nth-child(6), .Page_ListeCollaborateur-root .main .main-table-data td:nth-child(6){
+  text-align: center;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Numero{
+  width : 5%;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Description{
+  width : 30%;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Fonction{
+  width : 30%;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Agence{
+  width : 10%;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Niveau{
+  width : 15%;
+}
+
+/*dimension colonne*/
+.Page_ListeCollaborateur-root .main .main-table-data .table-col-Icone{
+  width : 10%;
+}
+
+/*tableau entete*/
+.Page_ListeCollaborateur-root .main .main-table-data thead tr{
+  font-size: 20px;
+  background-color: #C6E1F2;
+}
+
+/*tableau body et lignes*/
+.Page_ListeCollaborateur-root .main .main-table-data tbody tr:hover{
+  background-color: #eee8e852;
+}
+.Page_ListeCollaborateur-root .main .main-table-data tbody th:hover{
+  cursor: pointer;
+}
+
+/*icone trash can de chaque ligne*/
+.Page_ListeCollaborateur-root .main .liste-element-Icone{
+    width: 25px;
+    height: auto;
+    padding: 3px 3px;
+    cursor: pointer;
+}
+
+/*passer sur l'icone trash can de chaque ligne*/
+.Page_ListeCollaborateur-root .main .liste-element-Icone:hover{
+    fill: red;
+}
+
+/*cliquer sur l'icone trash can de chaque ligne*/
+.Page_ListeCollaborateur-root .main .liste-element-Icone:active{
+    fill: #fff;
+    background-color: red;
+}
+
+
+
+/*div qui prend tout l'écran pour le spinner*/
+.Page_ListeCollaborateur-root .loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/*chargement après action ou clic sur bouton submit (spinner)*/
+.Page_ListeCollaborateur-root .spinner {
+  width: 50px;
+  height: 50px;
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  z-index:1000;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

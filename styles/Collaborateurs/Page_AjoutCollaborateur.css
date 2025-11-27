@@ -1,0 +1,115 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* plage de poids */
+  font-stretch: 75% 100%; /* plage de largeur */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+.PageAjoutCollaborateur-root * {
+  margin : 0;
+  padding : 0;
+  box-sizing : border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.PageAjoutCollaborateur-root {
+  display : flex;
+  align-items : center;
+  justify-content : center;
+  min-height : 100dvh;
+  background : #eeee
+}
+
+/*formulaire de connexion*/
+.PageAjoutCollaborateur-root .container_Add {
+  position :relative;
+  width : 600px;
+  height : 650px;
+  background : #fff;
+  border-radius : 25px;
+  display : inline-block;
+  padding : 20px 60px;
+  min-width : 300px;
+}
+
+/*titre*/
+.PageAjoutCollaborateur-root h1{
+  color : #000000;
+  margin-bottom : 40px;
+  text-align : center;
+  font-family: 'Manrope', sans-serif;
+}
+
+/*champs texte, bouton, listes*/
+.PageAjoutCollaborateur-root .container_Add .inputs,  .PageAjoutCollaborateur-root .container_Add .ButtonEvent,  .PageAjoutCollaborateur-root .container_Add .ListeElements{
+  display : flex;
+  flex-direction : column
+}
+
+/*champs input text identifiant et mot de passe*/
+.PageAjoutCollaborateur-root .container_Add .inputs input[type='email'], input[type='password'], input[type='text'], input[type='tel'], .PageAjoutCollaborateur-root .container_Add .ListeElements{
+  padding : 15px 12px 15px 40px;
+  width: 100%;
+  border-radius : 5px;
+  border : none;
+  background-color : #f2f2f2;
+  margin-bottom : 10px;
+  outline : none;
+}
+
+/*bouton créer*/
+.PageAjoutCollaborateur-root .container_Add .ButtonEvent button{
+  padding : 15px;
+  margin-top : 20px
+}
+
+/*logo astoria*/
+.PageAjoutCollaborateur-root .logoAstoria {
+  width: 50px;
+  height: auto;
+  display : block;
+  margin : 0 auto;
+}
+
+/*Style de l'écran lors d'un chargement nécessiant le spinner*/
+.PageAjoutCollaborateur-root .loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/*chargement après action ou clic sur bouton submit (spinner)*/
+.PageAjoutCollaborateur-root .spinner {
+  width: 50px;
+  height: 50px;
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

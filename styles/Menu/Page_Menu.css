@@ -1,0 +1,365 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* plage de poids */
+  font-stretch: 75% 100%; /* plage de largeur */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+
+.PageMenu-root *, .PageMenu-root *::before, .PageMenu-root *::after {
+  margin : 0;
+  padding : 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Le html, body et #root doivent faire 100% hauteur */
+html, body{
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+/* "body" */
+.PageMenu-root{
+    display : flex; 
+    align-items : center;
+    justify-content : center;
+    height : 100vh;
+    min-height: 100dvh;
+    overflow: hidden;
+}
+
+.PageMenu-root .main {
+  overflow: hidden;
+  height: 100%;
+}
+
+
+/*tout l'écran*/
+.PageMenu-root .screen {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  height: 100vh; /* toute la hauteur viewport */
+  width: 100vw;
+  background: #f5f5f5;
+}
+
+
+/*------------- Barre de navigation à gauche de l'écran (navigation entre les onglets) -------------*/
+
+/*définit la div barre de navigation à droite de l'écran*/
+.PageMenu-root .side-navigation {
+  background: white;
+  padding: 20px;
+  height: 100%;
+  width: 250px;
+  overflow-y: auto;
+}
+
+/*paramètre la div du logo*/
+.PageMenu-root .logoAstoria {
+    display : block;
+    margin-bottom: 130px;
+}
+
+/*paramètre le logo*/
+.PageMenu-root .logoImgAstoria {
+    width: 50px;
+    height : auto;
+}
+
+/*commence à paramètrer la liste d'objet de la barre de navigation*/
+.PageMenu-root .navigation-links {
+    list-style : none;
+    position : relative;
+    font-family : 'Manrope', sans-serif;
+}
+
+/*barre de navigation : éléments de la liste*/
+.PageMenu-root .navigation-links li {
+    padding : 10px 0;
+}
+
+/*les éléments texte de la liste d'objet de la barre de navigation*/
+.PageMenu-root .navigation-links li a {
+    position: relative;   /* permet à z-index de marcher */
+    z-index: 2;           /* place le lien au-dessus de .active */
+    color : #27466F;
+    text-decoration : none;
+    padding : 10px 14px;
+    display : flex;
+    align-items: center;
+}
+
+/*les icones associés aux éléments texte de la liste d'objets*/
+.PageMenu-root .icon-menu {
+    width : 20px;
+    margin-right: 10px;
+    fill: #27466F;
+}
+
+/*icone documents*/
+.PageMenu-root .icon-menu-file {
+    width : 15px;
+    margin-right: 10px;
+    margin-left: 3px;
+    fill: #27466F;
+}
+
+/*icone gel des avoirs*/
+.PageMenu-root .icon-menu-snow {
+    width : 18px;
+    margin-right: 10px;
+    fill: #27466F;
+}
+
+/*configure une barre signifiant que la souris est sur un item de la lsite d'éléments de la barre de navigation*/
+.PageMenu-root .active {
+    --active-top: 2.5%;
+    top: var(--active-top);
+
+    background-color: #27466F;
+    width: 100%;
+    height: 47px;
+    position: absolute;
+    left: 0;
+    z-index: 1;
+    border-radius: 6px;
+    box-shadow: 0 5px 10px rgba(255, 255, 255, 0.4);
+    display: block;
+    transition: top 0.2s;
+    pointer-events: none;
+}
+
+/*liens actifs de la barre de navigation*/
+.PageMenu-root .navigation-links li a.active-link {
+    color: white;
+}
+
+/*icones dans le liens actifs de la barre de navigation*/
+.PageMenu-root .navigation-links li a.active-link .icon-menu,
+.PageMenu-root .navigation-links li a.active-link .icon-menu-file,
+.PageMenu-root .navigation-links li a.active-link .icon-menu-snow {
+    fill: white;
+}
+
+
+/*si la fenêtre est réduite, fais en sorte d'afficher une barre de navigation réduite elle aussi*/
+@media only screen and (max-width : 600px){
+    .PageMenu-root .side-navigation{
+        width: 110px;
+    }
+    .PageMenu-root .logoImgAstoria{
+        display: block;
+    }
+    .PageMenu-root .navigation-links li a p{
+        display : none;
+    }
+    .PageMenu-root .navigation-links li a i{
+        margin-right: 0;
+    }
+    .PageMenu-root .navigation-links li a {
+        justify-content: center;
+    }
+}
+
+/*--------------------------------------------Div Main---------------------------------------------------*/
+
+/* Container principal droit qui contient les div 'top' et 'bottom'*/
+.PageMenu-root .main {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 20px;
+  overflow-y: auto;
+  margin-left: 30px;
+  background: #f5f5f5;
+  overflow: hidden;
+}
+
+
+/*-------------------------------------------- Partie 'TOP' ---------------------------------------------------*/
+
+
+
+/* Partie haute, 'top' (en grid) qui prend 1/5 de la hauteur de l'écran */
+.PageMenu-root .top {
+    position : relative;
+  flex: 1;
+  background-color: #27466F;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 25px;
+}
+
+/*titre de la partie 'top', le 'Bonjour, charegement...' */
+.PageMenu-root .label-titre{
+    position : fixed;
+    color : #fff;
+    font-family : 'Manrope', sans-serif;
+}
+
+/*icones paramètres à droite de l'écran (pour modifier le mot de passe, se déconnecter ...)*/
+.PageMenu-root .top .icon-gear{
+    position : absolute;
+    top: 30px;
+    right: 20px;
+    transform: translateY(-50%);
+    width : 25px;
+    height: auto;
+    cursor : pointer;
+    fill: #fff;
+    user-select: none;
+}
+
+
+/*----------Menu déroulant (déconnexion, changer de mot de passe...)----------*/
+
+/*lien menu déroulant*/
+.PageMenu-root .menu-dropdown a{
+    color : #000;
+    text-decoration: none;
+}
+
+/*liste menu déroulant*/
+.PageMenu-root .menu-dropdown ul{
+    list-style: none;
+    list-style-type: none;
+    font-weight:bold;
+}
+
+/*éléments de la liste menu déroulant*/
+.PageMenu-root .menu-dropdown li{
+    padding: 8px 16px;
+    border-bottom: 1px solid #e5e5e5;
+    user-select: none;
+}
+
+/*dernier élément de la liste menu déroulant*/
+.PageMenu-root .menu-dropdown li:last-child {
+    border-bottom: none;
+}
+
+/*hover la liste*/
+.PageMenu-root .menu-dropdown li:hover {
+    background-color: #610432;
+    color: white;
+    cursor: pointer;
+}
+
+/*hover le lien*/
+.PageMenu-root .menu-dropdown li:hover a{
+    color: white;
+}
+
+/*titre du menu déroulant 'Paramètres utilisateur'*/
+.PageMenu-root .titre-dropdown{
+    padding: 20px 50px;
+}
+
+/*div menu déroulant (conteneur)*/
+.PageMenu-root .menu-dropdown{
+    position:absolute;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    /*height: 200px;
+    width : 200px;*/
+    top: 50px;
+    right: 30px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    display : block;
+}
+
+
+/*-------------------------------------------- Partie 'BOTTOM' ---------------------------------------------------*/
+
+/* Partie basse, 'bottom' (en grid) qui prend 4/5 de la hauteur et qui contient les bulles des onglets de la barre de navigation */
+.PageMenu-root .bottom {
+  flex: 4;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 25px;
+  border: 4px solid #C6E1F2; 
+  overflow-y: auto;
+}
+
+/*div contenant les composants bulles, div créées dans la fonction 'renderContent()' dans la div 'bottom'*/
+.PageMenu-root .SousMenu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+/*div crée à chaque composant ajouté*/
+.PageMenu-root .SousMenu_Bulle {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    transition: transform 0.2s;
+}
+
+/*quand on passe sur les bulles*/
+.PageMenu-root .SousMenu_Bulle:hover {
+    transform: translateY(-4px);
+}
+
+/*icone bulle*/
+.PageMenu-root .SousMenu_Icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+/*titre bulle*/
+.PageMenu-root .SousMenu_Titre {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+/*description bulle*/
+.PageMenu-root .SousMenu_LabelDescription {
+    font-size: 14px;
+    color: #666;
+    margin: 5px 0;
+}
+
+/*Voir détail bulle*/
+.PageMenu-root .SousMenu_LabelCliquable {
+    font-size: 14px;
+    color: #007bff;
+    cursor: pointer;
+    margin-top: auto;
+    text-decoration: underline;
+
+    width : 100%;
+    text-align: right;
+}
+
+
+
+ 

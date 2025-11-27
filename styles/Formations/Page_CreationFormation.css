@@ -1,0 +1,598 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* plage de poids */
+  font-stretch: 75% 100%; /* plage de largeur */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+.Page_CreationFormation-root * {
+  margin : 0;
+  padding : 0;
+  box-sizing : border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.Page_CreationFormation-root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #e5e5e5;
+    min-height: 100vh; /* Permet le scroll si le contenu déborde */
+    height:auto;
+    padding-top: 30px;
+    gap: 30px; /* espace entre header et main */
+}
+
+
+/*-------------------------------------------- Partie 'HEADER' ---------------------------------------------------*/
+
+/*partie haute de la page*/
+.Page_CreationFormation-root .header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    height: 80px;
+    background-color: #fff;
+    border-radius: 25px;
+}
+
+/*titre*/
+.Page_CreationFormation-root .header .header-titre{
+    padding : 15px;
+}
+/*titre*/
+.Page_CreationFormation-root .header .header-titre h1{
+    font-family: 'Manrope', sans-serif;
+}
+
+
+/*-------------------------------------------- Partie 'MAIN' ---------------------------------------------------*/
+
+
+/*-------------------------------------------- Rendu 1 ---------------------------------------------------*/
+
+/*partie basse et milieu de la page*/
+.Page_CreationFormation-root .main{
+    display:flex;
+    width:90%;
+    height: auto;
+    background-color: #fff;
+    border-radius: 25px;
+    padding: 20px;
+}
+
+/*div progress bar*/
+.Page_CreationFormation-root .main .main-progress {
+  margin-bottom: 20px;
+  width: 400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/*progress bar partie blanche*/
+.Page_CreationFormation-root .main .main-progress .main-progress-bar-incompleted {
+  width: 100%;
+  background-color: #ddd;
+  height: 10px;
+  position: relative;
+}
+
+/*progress bar partie verte remplie*/
+.Page_CreationFormation-root .main .main-progress .main-progress-bar-completed {
+  background-color: green;
+  height: 10px;
+  transition: width 0.3s ease;
+}
+
+/*div main inputs*/
+.Page_CreationFormation-root .main .main-container {
+  width: 85%;
+  margin: 0 auto;
+}
+
+/*div composant rendu 1*/
+.Page_CreationFormation-root .main .main-rendu1{
+    display: flex;
+    flex-direction: column;
+}
+
+/*div contenant les listes de type de formations*/
+.Page_CreationFormation-root .main .main-rendu1 .container-liste-type{
+    display: flex;
+    flex-direction: row;
+}
+
+.Page_CreationFormation-root .main .label{
+    font-size: 19px;
+    font-weight: bold;
+    margin-top : 10px;
+    margin-bottom: 10px;
+    font-family: 'Manrope', sans-serif;
+}
+
+/*liste type de formation et liste thème*/
+.Page_CreationFormation-root .main .liste,
+.Page_CreationFormation-root .main .main-rendu1 .date-annee{
+  padding : 15px 12px 15px 40px;
+  margin-right: 10px;
+  border-radius : 5px;
+  border : none;
+  background-color : #f2f2f2;
+  margin-bottom : 10px;
+  outline : none;
+}
+
+.Page_CreationFormation-root .main .main-rendu1 .liste-date,
+.Page_CreationFormation-root .main .main-rendu1 .date-heure,
+.Page_CreationFormation-root .main .main-rendu1 .date-minute,
+.Page_CreationFormation-root .main .main-rendu1 .duree-heure,
+.Page_CreationFormation-root .main .main-rendu1 .duree-minute{
+  padding : 15px 12px 15px;
+  border-radius : 5px;
+  border : none;
+  background-color : #f2f2f2;
+  margin-bottom : 10px;
+  outline : none;
+}
+
+.Page_CreationFormation-root .main .main-rendu1 .liste-date{
+  margin-right: 10px;
+}
+
+.Page_CreationFormation-root .main .main-rendu1 .date-heure,
+.Page_CreationFormation-root .main .main-rendu1 .date-minute,
+.Page_CreationFormation-root .main .main-rendu1 .duree-heure,
+.Page_CreationFormation-root .main .main-rendu1 .duree-minute{
+  text-align: center;
+}
+
+/*liste type de formation*/
+.Page_CreationFormation-root .main .main-rendu1 .container-liste-type .liste-type-formation{
+    width:40%;
+}
+
+/*liste thème de formation*/
+.Page_CreationFormation-root .main .main-rendu1 .container-liste-type .liste-theme-formation{
+    width:60%;
+}
+
+.Page_CreationFormation-root .main .main-rendu1 .container-date-heure{
+  display : flex;
+  flex-direction: row;
+  width : 100%;
+}
+
+/*composant rendu 1, div date*/
+.Page_CreationFormation-root .main .main-rendu1 .Date{
+    display: flex;
+    flex-direction: row;
+    width : 40%;
+}
+
+/*date champs input jours*/
+.Page_CreationFormation-root .main .main-rendu1 .Date .liste-jours{
+    width:15%;
+}
+
+/*date champs input mois*/
+.Page_CreationFormation-root .main .main-rendu1 .Date .liste-mois{
+    width:30%;
+}
+
+/*date champs input annee*/
+.Page_CreationFormation-root .main .main-rendu1 .Date .date-annee{
+    width:30%;
+}
+
+/*composant rendu 1, div heure*/
+.Page_CreationFormation-root .main .main-rendu1 .Heure{
+    display: flex;
+    flex-direction: row;
+    width : 60%;
+}
+
+/*date champs input mois*/
+.Page_CreationFormation-root .main .main-rendu1 .Heure .date-heure{
+    width:15%;
+}
+
+/*date champs input annee*/
+.Page_CreationFormation-root .main .main-rendu1 .Heure .date-minute{
+    width:15%;
+}
+
+/*div checkbox*/
+.Page_CreationFormation-root .main .main-rendu1 .container-checkbox{
+  padding : 10px 10px;
+}
+
+/*checkbox*/
+.Page_CreationFormation-root .main .main-rendu1 .container-checkbox .checkbox-obligatoire{
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/*composant rendu 1, div duree*/
+.Page_CreationFormation-root .main .main-rendu1 .Duree{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+/*duree champs input mois*/
+.Page_CreationFormation-root .main .main-rendu1 .Duree .duree-heure{
+    width:9%;
+}
+
+/*duree champs input annee*/
+.Page_CreationFormation-root .main .main-rendu1 .Duree .duree-minute{
+    width:9%;
+}
+
+.Page_CreationFormation-root .main .main-rendu1 .label-h{
+  padding : 10px 10px;
+  margin-top: 5px;
+}
+
+/*div bouton suivant/précédent*/
+.Page_CreationFormation-root .main .main-buttons {
+  display : flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/*bouton suivant/précédent*/
+.Page_CreationFormation-root .main .main-buttons .btn-navigate-tab{
+  width: 20%;
+  padding: 15px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+
+
+/*-------------------------------------------- Rendu 2 ---------------------------------------------------*/
+
+/*div composant rendu 2*/
+.Page_CreationFormation-root .main .main-rendu2{
+    display: flex;
+    flex-direction: column;
+}
+ 
+.Page_CreationFormation-root .main .main-rendu2 .container-liste-formateur,
+.Page_CreationFormation-root .main .main-rendu2 .container-liste-formateurexterne{
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+
+.Page_CreationFormation-root .main .main-rendu2 .container-liste-formateur .liste-formateur,
+.Page_CreationFormation-root .main .main-rendu2 .container-liste-formateur .input-formateur-occasionnel,
+.Page_CreationFormation-root .main .main-rendu2 .container-liste-formateurexterne .liste-formateur-externe{
+  width : 50%;
+}
+
+/*gère la couleurs du champs input formateur occasionnel du rendu 2*/
+.Page_CreationFormation-root .main .main-rendu2 .container-liste-formateur .input-formateur-occasionnel::placeholder{
+  color: black;
+  opacity: 1;
+}
+
+/*gère la couleurs du champs input formateur occasionnel du rendu 2 lorsqu'il est disabled*/
+.Page_CreationFormation-root .main .main-rendu2 .container-liste-formateur .input-formateur-occasionnel:disabled::placeholder{
+  color: black;
+  opacity: 0.3;
+}
+
+/*div checkbox*/
+.Page_CreationFormation-root .main .main-rendu2 .container-checkboxes{
+  display: flex;
+  flex-direction: row;
+  width : 50%;
+  padding : 10px 10px;
+}
+
+/*checkbox*/
+.Page_CreationFormation-root .main .main-rendu2 .checkbox{
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/*label checkbox*/
+.Page_CreationFormation-root .main .main-rendu2 .container-checkboxes .label-checkbox{
+  margin-right: 50px;
+}
+
+.Page_CreationFormation-root .main .main-rendu2 .container-public .container-tous{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom : 20px;
+}
+
+
+.Page_CreationFormation-root .main .main-rendu2 .container-public .container-gauche-droite{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.Page_CreationFormation-root .main .main-rendu2 .container-public .container-gauche,
+.Page_CreationFormation-root .main .main-rendu2 .container-public .container-droit{
+  display: flex;
+  flex-direction: column;
+}
+
+.Page_CreationFormation-root .main .main-rendu2 .container-public .checkbox-public-label{
+  display: flex;
+  flex-direction: row;
+  margin-bottom : 10px;
+}
+
+
+
+
+/*-------------------------------------------- Rendu 3 ---------------------------------------------------*/
+
+/*div composant rendu 3*/
+.Page_CreationFormation-root .main .main-rendu3{
+    display: flex;
+    flex-direction: column;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-label-bureaux{
+  width: 100%;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-label-bureaux .container-label-titre{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 30px;
+  margin-top: 10px;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-label-bureaux .container-label-titre .label-astoria,
+.Page_CreationFormation-root .main .main-rendu3 .container-label-bureaux .container-label-titre .label-insinia,
+.Page_CreationFormation-root .main .main-rendu3 .container-label-bureaux .container-label-titre .label-courtage{
+  font-size: 19px;
+  font-weight: bold;
+  color: #27466F;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-label-bureaux .container-label-titre .astoria{
+  width: 60%;
+  text-align: center;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-label-bureaux .container-label-titre .insinia{
+  width: 20%;
+  text-align: center;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-label-bureaux .container-label-titre .courtage{
+  width: 20%;
+  text-align: center;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-bureaux{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-bureaux .container-bureau-astoria{
+  width: 60%;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 50px;
+  border-right: thin solid #27466F;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-bureaux .container-bureau-insinia{
+  width: 20%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  border-right: thin solid #27466F;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-bureaux .container-bureau-courtage{
+  width: 20%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .checkbox-public-label{
+  display: flex;
+  flex-direction: row;
+  margin-bottom : 10px;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .checkbox {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-agences{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .container-agences .gauche,
+.Page_CreationFormation-root .main .main-rendu3 .container-agences .milieu-gauche,
+.Page_CreationFormation-root .main .main-rendu3 .container-agences .milieu-droit,
+.Page_CreationFormation-root .main .main-rendu3 .container-agences .droit{
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+/*-------------------------------------------- Rendu 4 ---------------------------------------------------*/
+
+/*div composant rendu 4*/
+.Page_CreationFormation-root .main .main-rendu4{
+    display: flex;
+    flex-direction: column;
+}
+
+.Page_CreationFormation-root .main .main-rendu4 .container-table{
+  width: 100%;
+}
+
+/*tableau*/
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur{
+  width:100%;
+}
+
+/*espacement entre les lignes*/
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur tbody td, 
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur thead th{
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur tbody td:nth-child(1), .Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur tbody th:nth-child(1), 
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur tbody td:nth-child(4), .Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur tbody th:nth-child(4){
+  text-align: center;
+}
+
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur tbody td:nth-child(2), .Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur tbody th:nth-child(2), 
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur tbody td:nth-child(3), .Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur tbody th:nth-child(3){
+  text-align: left;
+}
+
+/*dimension colonne*/
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur .table-col-Checkbox{
+  width : 10%;
+}
+
+/*dimension colonne*/
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur .table-col-Description{
+  width : 40%;
+}
+
+/*dimension colonne*/
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur .table-col-Fonction{
+  width : 40%;
+}
+
+/*dimension colonne*/
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur .table-col-Agence{
+  width : 10%;
+}
+
+
+/*tableau entete*/
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur thead tr{
+  font-size: 20px;
+  background-color: #C6E1F2;
+}
+
+/*tableau body et lignes*/
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur tbody tr:hover{
+  background-color: #eee8e852;
+}
+
+/*checkbox du tableau de collaborateur*/
+.Page_CreationFormation-root .main .main-rendu4 .container-table .table-data-collaborateur .checkbox-table-collaborateur:hover{
+  cursor: pointer;
+}
+
+/*checkbox*/
+.Page_CreationFormation-root .main .main-rendu4 .table-data-collaborateur .checkbox{
+  cursor: pointer;
+}
+
+
+
+
+/*Style de l'écran lors d'un chargement nécessiant le spinner*/
+.Page_CreationFormation-root .loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.Page_CreationFormation-root .spinner {
+  width: 50px;
+  height: 50px; /* crée un carré de 50*50 */
+  border: 6px solid #f3f3f3; /*crée une bordure au carré*/
+  border-top: 6px solid #333; /*change la bordure du haut en blanc*/ 
+  border-radius: 50%; /*transforme le carré en cercle*/
+  animation: spin 1s linear infinite; /* crée une animation nommée 'spin' avec une durée de 1 seconde, une vitesse de rotation constante et une répétition à l'inifi */
+}
+
+@keyframes spin { /*utilise l'animation de 'spin'*/
+  to { transform: rotate(360deg); } /*fait tourner l'élément sur lui-même (360°)*/
+}
+
+
+
+/*----------------------Implémentation des cadres rouges autour des éléments nécessaires et non renseignés coté web ---------------------*/
+
+.Page_CreationFormation-root .main .main-rendu1 .input-red {
+  border: 1px solid red;
+}
+
+.Page_CreationFormation-root .main .main-rendu2 .input-red {
+  border: 1px solid red;
+}
+
+.Page_CreationFormation-root .main .main-rendu2 .checkbox-red {
+  accent-color: red;
+  outline: 1px solid red;
+  outline-offset: 2px;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .input-red {
+  border: 1px solid red;
+}
+
+.Page_CreationFormation-root .main .main-rendu3 .input-red {
+  accent-color: red;
+  outline: 2px solid red;
+  outline-offset: 2px;
+}
+
+.Page_CreationFormation-root .main .main-rendu4 .input-red {
+  border: 1px solid red;
+}
+
+.Page_CreationFormation-root .main .main-rendu4 .input-red {
+  accent-color: red;
+  outline: 2px solid red;
+  outline-offset: 2px;
+}

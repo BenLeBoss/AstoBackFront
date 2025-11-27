@@ -1,0 +1,195 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* plage de poids */
+  font-stretch: 75% 100%; /* plage de largeur */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+.Page_Recap_EnvoiConvocationFormation-root * {
+  margin : 0;
+  padding : 0;
+  box-sizing : border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.Page_Recap_EnvoiConvocationFormation-root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #e5e5e5;
+    min-height: 100vh; /* Permet le scroll si le contenu déborde */
+    height:auto;
+    padding-top: 30px;
+    gap: 30px; /* espace entre header et main */
+}
+
+
+/*-------------------------------------------- Partie 'HEADER' ---------------------------------------------------*/
+
+/*partie haute de la page*/
+.Page_Recap_EnvoiConvocationFormation-root .header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    height: 150px;
+    background-color: #fff;
+    border-radius: 25px;
+}
+
+/*titre*/
+.Page_Recap_EnvoiConvocationFormation-root .header .header-titre{
+    padding : 15px;
+}
+
+/*titre*/
+.Page_Recap_EnvoiConvocationFormation-root .header .header-titre h1{
+    font-family: 'Manrope', sans-serif;
+}
+
+.Page_Recap_EnvoiConvocationFormation-root .header .container-label{
+  width:90%;
+  margin-top: 15px;
+}
+
+.Page_Recap_EnvoiConvocationFormation-root .header .header-label{
+  font-size: 20px;
+}
+
+/*-------------------------------------------- Partie 'MAIN' ---------------------------------------------------*/
+
+/*partie basse et milieu de la page*/
+.Page_Recap_EnvoiConvocationFormation-root .main{
+    display:flex;
+    flex-direction: column;
+    width:90%;
+    height: auto;
+    background-color: #fff;
+    border-radius: 25px;
+    padding: 20px;
+}
+
+/*tableau*/
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap{
+  width:100%;
+}
+
+/*espacement entre les lignes du tableau*/
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap tbody td, 
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap thead th{
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+
+/*tableau*/
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap thead tr{
+  font-size: 20px;
+  background-color: #C6E1F2;
+}
+
+/*dimension colonne index*/
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap .table-data-col-index{
+  width : 10%;
+}
+
+/*dimension colonne description*/
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap .table-data-col-description{
+  width : 30%;
+}
+
+/*dimension colonne mail*/
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap .table-data-col-mail{
+  width : 40%;
+}
+
+/*dimension colonne agence*/
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap .table-data-col-agence{
+  width : 20%;
+}
+
+
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap td:nth-child(1), .Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap td:nth-child(1),
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap tbody td:nth-child(4), .Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap tbody th:nth-child(4){
+  text-align: center;
+}
+
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap tbody td:nth-child(2), .Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap tbody th:nth-child(2), 
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap tbody td:nth-child(3), .Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap tbody th:nth-child(3){
+  padding-left: 20px;
+  text-align: left;
+}
+
+
+/*ligne de calcul de total des heures*/
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap .table-data-total-heures{
+  background-color: #f3f3f3;
+}
+
+/*ligne de total des heures colonne du label de total des heures*/
+.Page_Recap_EnvoiConvocationFormation-root .main .table-data-recap .table-data-total-heures .colonne-label-total{
+  text-align: right;
+  font-weight: bold;
+}
+
+/*div bouton suivant/précédent*/
+.Page_Recap_EnvoiConvocationFormation-root .main .main-buttons {
+  display : flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/*bouton suivant/précédent*/
+.Page_Recap_EnvoiConvocationFormation-root .main .main-buttons .btn-navigate-tab{
+  width: 20%;
+  padding: 15px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+
+
+
+
+
+/*Style de l'écran lors d'un chargement nécessiant le spinner*/
+.Page_Recap_EnvoiConvocationFormation-root .loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.Page_Recap_EnvoiConvocationFormation-root .spinner {
+  width: 50px;
+  height: 50px; /* crée un carré de 50*50 */
+  border: 6px solid #f3f3f3; /*crée une bordure au carré*/
+  border-top: 6px solid #333; /*change la bordure du haut en blanc*/ 
+  border-radius: 50%; /*transforme le carré en cercle*/
+  animation: spin 1s linear infinite; /* crée une animation nommée 'spin' avec une durée de 1 seconde, une vitesse de rotation constante et une répétition à l'inifi */
+}
+
+@keyframes spin { /*utilise l'animation de 'spin'*/
+  to { transform: rotate(360deg); } /*fait tourner l'élément sur lui-même (360°)*/
+}
